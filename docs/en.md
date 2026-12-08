@@ -127,3 +127,5 @@ events per minute at most.
 The REST API and the event stream of the controller come from
 [PyISY](https://github.com/automicus/PyISY) (Apache 2.0, Automicus), see
 `THIRD_PARTY_NOTICES.md`.
+
+Universal Devices and its logo are trademarks of Universal Devices, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Universal Devices, Inc.

@@ -29,3 +29,5 @@ npx github:GladysAssistant/integration-store .
 ```
 
 Runtime dependency: the Gladys integration SDK only. Licence: Apache-2.0.
+
+Universal Devices and its logo are trademarks of Universal Devices, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Universal Devices, Inc.

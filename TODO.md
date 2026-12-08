@@ -230,3 +230,4 @@ up to date at the end of every milestone.
 - **Not checked**: Docker is not installed on this PC, so no image build and
   no end-to-end test in a container; never run against a real controller.
   The store validator could not be run from the development agent.
+- 2026-12-08 — Logo: permitted; header logo of https://www.universal-devices.com/ (https://www.universal-devices.com/images/logo.svg, copied as is to assets/logo.svg, the UD symbol); the site has no terms, brand or press page (only /privacy.html, no clause on marks); holder read in the footer: Universal Devices, Inc.

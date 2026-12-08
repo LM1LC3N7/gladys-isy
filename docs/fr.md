@@ -136,3 +136,5 @@ déclenche jamais. 120 événements par minute au plus.
 L'API REST et le flux d'événements du contrôleur viennent de
 [PyISY](https://github.com/automicus/PyISY) (Apache 2.0, Automicus), voir
 `THIRD_PARTY_NOTICES.md`.
+
+Universal Devices et son logo sont des marques d'Universal Devices, Inc. Cette intégration est non officielle, sans lien avec Universal Devices, Inc. ni approuvée par Universal Devices, Inc.

@@ -67,3 +67,5 @@ networking resources not ported.
 the WebSocket client of `src/isy/websocket.js` from
 <https://github.com/LM1LC3N7/gladys-system-bridge> (Apache License 2.0, same
 author as this integration).
+
+Universal Devices and its logo are trademarks of Universal Devices, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Universal Devices, Inc.
