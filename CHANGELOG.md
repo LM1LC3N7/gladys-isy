@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Universal Devices (with its trademark notice)
@@ -66,7 +68,8 @@ the notes of the version's GitHub Release.
 - Declared safe addresses compared without leading zeros; those matching no
   node are listed in the status.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-isy/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-isy/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-isy/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-isy/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-isy/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-isy/releases/tag/v0.1.1
